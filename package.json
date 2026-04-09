@@ -1,0 +1,21 @@
+{
+  "name": "finance-ai",
+  "version": "1.0.0",
+  "description": "Intelligent Investment Advisory System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "investment",
+    "portfolio",
+    "finance",
+    "advisory"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
